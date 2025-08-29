@@ -1,0 +1,4 @@
+amount,txn_type,merchant,date,Date,Amount,Category
+1250.0,debit,AMAZON IN. Avl bal,2025-08-25,2025-08-25,1250.0,Shopping
+24.0,debit,zomato,2025-08-24,2025-08-24,24.0,Food
+5000.0,credit,IMPS. Ref,2025-08-23,2025-08-23,5000.0,Transfers
